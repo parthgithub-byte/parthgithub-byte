@@ -132,7 +132,7 @@
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
           stroke-dashoffset="0"
-          size="51.61469741276714"
+          size="51.57370860949513"
           data-testid="lang-donut"
         />
       </g>
@@ -146,8 +146,8 @@
           stroke="#3572A5"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="259.44376673473494"
-          size="23.272863419272564"
+          stroke-dashoffset="259.2377345375529"
+          size="23.254381729597227"
           data-testid="lang-donut"
         />
       </g>
@@ -161,8 +161,8 @@
           stroke="#e34c26"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="376.42593752831147"
-          size="7.185090921132751"
+          stroke-dashoffset="376.1270062263135"
+          size="7.179385021592111"
           data-testid="lang-donut"
         />
       </g>
@@ -176,8 +176,8 @@
           stroke="#663399"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="412.54214369344004"
-          size="6.71451906447909"
+          stroke-dashoffset="412.21453141211566"
+          size="6.709186860382276"
           data-testid="lang-donut"
         />
       </g>
@@ -191,8 +191,8 @@
           stroke="#f34b7d"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="446.2929977180098"
-          size="4.236836254104748"
+          stroke-dashoffset="445.93858285553665"
+          size="4.233471653391767"
           data-testid="lang-donut"
         />
       </g>
@@ -206,8 +206,8 @@
           stroke="#3178c6"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="467.5896595585832"
-          size="2.7116508942081747"
+          stroke-dashoffset="467.2183323682986"
+          size="2.7094974896428776"
           data-testid="lang-donut"
         />
       </g>
@@ -221,8 +221,8 @@
           stroke="#b07219"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="481.21990360393454"
-          size="2.144842598681209"
+          stroke-dashoffset="480.8377522217099"
+          size="2.222552359600639"
           data-testid="lang-donut"
         />
       </g>
@@ -236,8 +236,8 @@
           stroke="#3D6117"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="492.00105840573184"
-          size="2.119499435354321"
+          stroke-dashoffset="492.0095188859339"
+          size="2.1178162762979746"
           data-testid="lang-donut"
         />
       </g>
@@ -250,21 +250,21 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 51.61%
+        JavaScript 51.57%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 23.27%
+        Python 23.25%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 7.19%
+        HTML 7.18%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
@@ -278,7 +278,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f34b7d" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C++ 4.24%
+        C++ 4.23%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
@@ -292,7 +292,7 @@
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#b07219" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Java 2.14%
+        Java 2.22%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
