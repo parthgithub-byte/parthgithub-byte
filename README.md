@@ -12,7 +12,7 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=parthgithub-byte&label=Views&color=0A66C2&style=flat-square" />
 </p>
 
-I'm a **Software Engineering student at Dr. D. Y. Patil Institute of Technology, Pune**, exploring full-stack development and AI while building practical web applications.
+I'm a **Computer Engineering student at Dr. D. Y. Patil Institute of Technology, Pune**, exploring full-stack development and AI while building practical web applications.
 
 ---
 
