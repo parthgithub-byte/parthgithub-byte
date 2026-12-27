@@ -12,33 +12,27 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=parthgithub-byte&label=Views&color=0A66C2&style=flat-square" />
 </p>
 
-I'm a Computer Engineering student at **Dr. D. Y. Patil Institute of Technology, Pune**, interested in building robust applications and in the space where full-stack development meets AI. I'm actively looking for **software engineering internships and entry-level roles**.
+I'm a **Software Engineering student at Dr. D. Y. Patil Institute of Technology, Pune**, exploring full-stack development and AI while building practical web applications.
 
 ---
 
-## 🔭 What I'm Building
+## 🔭 Recent Work
 
-### 🔍 Digital Footprint Analyzer
+### 🕵️ [Digital Footprint Analysis System](https://github.com/parthgithub-byte/Data-Atlas)
 
-An OSINT tool that maps how much of a person is publicly visible online.
+A privacy-focused OSINT app for discovering and assessing a person's public digital footprint. It uses SearxNG for search, extracts identity clues, connects findings in a graph, and produces risk-scored reports.
 
-It runs queries through a self-hosted **SearxNG** metasearch instance rather than a commercial search API, which keeps it unmetered and avoids leaking the subject's identifiers to a third party. Results feed a **NetworkX** graph linking usernames, emails and domains, so indirect exposure paths — the account that isn't obviously yours until it's connected through two hops — become visible. A **FastAPI** layer serves the analysis with per-artefact risk scoring.
+`Python` · `Flask` · `SearxNG` · `NetworkX` · `SQLite`
 
-`Python` · `FastAPI` · `SearxNG` · `NetworkX`
+### 🏦 [Bank Transaction System](https://github.com/parthgithub-byte/Bank-Transaction-System)
 
-### 🚗 Safe Cruisers
+A Node.js and Express banking backend with JWT authentication, MongoDB, ledger-based transfers, and idempotency keys for transaction requests.
 
-An IoT vehicle safety system that intervenes rather than just warns.
+`Node.js` · `Express` · `MongoDB` · `JWT`
 
-Built on an **ESP32**, it combines eye-state monitoring for drowsiness with MQ-3 alcohol sensing on the driver side, and drives a **relay-based ignition interlock** when either crosses threshold. All detection logic runs on-device, so it stays functional with no network connection — a deliberate constraint, since a safety system that depends on connectivity isn't one.
+### ✨ [Full-Stack Resume Builder — GenAI Project](https://github.com/parthgithub-byte/Full-Stack-Resume-Builder-GenAI-Project)
 
-`ESP32` · `C++` · `Sensor Interfacing` · `Relay Control`
-
-### 💰 Finance Tracker
-
-A full-stack personal finance app with category-wise expense breakdowns, monthly budget targets and spending visualisations, built on a **React** frontend over a **Flask** REST API and a normalised **MySQL** schema.
-
-`React` · `Flask` · `Python` · `MySQL`
+An actively developed resume-builder project with separate frontend and backend workspaces.
 
 ---
 
@@ -51,41 +45,27 @@ A full-stack personal finance app with category-wise expense breakdowns, monthly
 </tr>
 <tr>
   <td><b>Web</b></td>
-  <td><img src="https://skillicons.dev/icons?i=react,flask,fastapi,html,css" /></td>
+  <td><img src="https://skillicons.dev/icons?i=react,nodejs,express,flask" /></td>
 </tr>
 <tr>
   <td><b>Data</b></td>
-  <td><img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres" /></td>
+  <td><img src="https://skillicons.dev/icons?i=mongodb,sqlite,mysql" /></td>
 </tr>
 <tr>
   <td><b>Tooling</b></td>
   <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,vscode" /></td>
 </tr>
 <tr>
-  <td><b>AI / LLM</b></td>
-  <td>LangChain · LangGraph · RAG architectures</td>
-</tr>
-<tr>
-  <td><b>Embedded</b></td>
-  <td>ESP32 · Sensor interfacing · Relay modules</td>
-</tr>
-<tr>
-  <td><b>Foundations</b></td>
-  <td>DSA · OOP · DBMS · Operating Systems · Computer Networks</td>
+  <td><b>Focus</b></td>
+  <td>Full-stack applications · AI · Practical web products</td>
 </tr>
 </table>
 
 ---
 
-## 📚 Currently Learning
-
-Agentic AI workflows with **LangChain** and **LangGraph**, retrieval-augmented generation, and system design for applications that need to scale past a single box.
-
----
-
 ## 🧮 Problem Solving
 
-I keep a steady practice in data structures and algorithms, working primarily in **C++** with a focus on optimising for time and space rather than just passing tests.
+I practice data structures and algorithms primarily in **C++**. You can find my solutions on [LeetCode](https://github.com/parthgithub-byte/leetcode) and [GeeksforGeeks](https://github.com/parthgithub-byte/gfg-codes).
 
 <details>
 <summary><b>📊 Stats &amp; activity</b></summary>
@@ -100,6 +80,10 @@ I keep a steady practice in data structures and algorithms, working primarily in
   <br/>
   <img height="160em" src="./profile-summary-card-output/radical/2-most-commit-language.svg" alt="Most Commit Language" />
   <img height="160em" src="./profile-summary-card-output/radical/4-productive-time.svg" alt="Productive Time" />
+</div>
+
+<div align="center">
+  <img src="./profile/activity.svg" alt="GitHub Activity Graph" />
 </div>
 
 <div align="center">
@@ -126,4 +110,4 @@ I keep a steady practice in data structures and algorithms, working primarily in
 
 **LinkedIn** [parth-p](https://www.linkedin.com/in/parth-p-987933289) &nbsp;·&nbsp; **Email** [23510841.dit@dypvp.edu.in](mailto:23510841.dit@dypvp.edu.in) &nbsp;·&nbsp; **LeetCode** [Thecodenthusiast](https://leetcode.com/u/Thecodenthusiast/) &nbsp;·&nbsp; **GeeksforGeeks** [parthpakharjng5](https://www.geeksforgeeks.org/user/parthpakharjng5/)
 
-Open to collaborating on open-source, hackathons, and anything at the intersection of AI and systems.
+Open to collaborating on open-source, hackathons, and practical projects at the intersection of full-stack development and AI.
